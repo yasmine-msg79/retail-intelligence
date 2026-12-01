@@ -4,4 +4,4 @@ __pycache__/
 .ipynb_checkpoints/
 data/
 docker-compose.yml
-notebooks/
+spark_playground.ipynb
